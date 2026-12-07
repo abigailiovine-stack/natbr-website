@@ -1,0 +1,64 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fbfbfb;font-family:Roboto,sans-serif}
+img.live{display:block;width:100%}
+.banner{position:relative;color:#fff;background:#0b0c0f;overflow:hidden;text-align:center;
+  padding:120px 40px 110px;min-height:680px;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.banner+.banner{border-top:1px solid #1d1f25}
+.banner .bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:grayscale(.35) brightness(.7)}
+.banner .shade{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(8,9,12,.62) 0%,rgba(8,9,12,.80) 60%,rgba(8,9,12,.93) 100%)}
+.inner{position:relative;max-width:980px}
+.eyebrow{font-family:'PT Sans';font-weight:700;letter-spacing:.28em;text-transform:uppercase;font-size:15px;color:#b9c3d3;margin-bottom:28px}
+.eyebrow:before,.eyebrow:after{content:"";display:inline-block;width:48px;height:1px;background:#c8102e;vertical-align:middle;margin:0 18px}
+.big{font-family:'PT Sans';font-weight:700;font-size:190px;line-height:.95;letter-spacing:-.01em}
+.big .vs{font-weight:400;font-size:.42em;color:#9aa3b2;letter-spacing:.02em;margin:0 .25em;vertical-align:.55em}
+.stmt{font-family:'PT Sans';font-size:40px;line-height:1.2;margin-top:22px;text-transform:uppercase;font-weight:400}
+.stmt b{font-weight:700}
+.src{font-family:Roboto;font-size:13px;color:#8b93a1;margin-top:26px;letter-spacing:.02em}
+.watch{display:inline-block;margin-top:36px;font-family:'PT Sans';font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:15px;color:#fff;text-decoration:none;border-bottom:2px solid #c8102e;padding-bottom:6px}
+.watch span{color:#e0475f}
+/* phone */
+body.phone .banner{padding:84px 24px 76px;min-height:560px}
+body.phone .eyebrow{font-size:12px;letter-spacing:.22em;margin-bottom:20px}
+body.phone .eyebrow:before,body.phone .eyebrow:after{width:22px;margin:0 10px}
+body.phone .big{font-size:110px}
+body.phone .big.small{font-size:76px}
+body.phone .stmt{font-size:24px;margin-top:16px}
+body.phone .src{font-size:11px;margin-top:20px;line-height:1.5}
+body.phone .watch{font-size:13px;margin-top:28px}
+</style></head>
+<body class="x">
+<img class="live" src="assets/__P___top.png">
+
+<section class="banner"><div class="bg" style="background-image:url(assets/bg1.jpg)"></div><div class="shade"></div>
+<div class="inner">
+<div class="eyebrow">Powers and Principalities</div>
+<div class="big">1 in 3</div>
+<div class="stmt">U.S. babies is born <b>by cesarean.</b></div>
+<div class="src">32.4% of U.S. births in 2024 &middot; CDC / National Center for Health Statistics, <i>Births: Final Data for 2024</i></div>
+<a class="watch" href="#">Watch the film <span>&rarr;</span></a>
+</div></section>
+
+<section class="banner"><div class="bg" style="background-image:url(assets/bg2.jpg)"></div><div class="shade"></div>
+<div class="inner">
+<div class="eyebrow">Informed Consent</div>
+<div class="big">1 in 5</div>
+<div class="stmt">U.S. mothers reported mistreatment<br><b>during maternity care.</b></div>
+<div class="src">CDC Vital Signs, MMWR 2023</div>
+<a class="watch" href="#">Watch the film <span>&rarr;</span></a>
+</div></section>
+
+<section class="banner"><div class="bg" style="background-image:url(assets/bg3.jpg)"></div><div class="shade"></div>
+<div class="inner">
+<div class="eyebrow">Access</div>
+<div class="big">38</div>
+<div class="stmt">Pennsylvania Labor and Delivery units<br><b>have closed since 2005.</b></div>
+<div class="src">PA Department of Human Services, Rural Health Transformation Plan (via WHP-TV, 2026)</div>
+<a class="watch" href="#">Watch the film <span>&rarr;</span></a>
+</div></section>
+
+<img class="live" src="assets/__P___bottom.png">
+</body></html>

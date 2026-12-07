@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b2a4a;--blue:#1d4f8c;--red:#b22234;--ink:#1a1a1a;--mute:#5a6470;--line:#e3e6ea}
+*{box-sizing:border-box}body{margin:0;font-family:'Source Sans 3',Arial,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3{font-family:'Libre Baskerville',Georgia,serif;font-weight:700;margin:0}
+a{color:inherit;text-decoration:none}.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.util{background:var(--navy);color:#cfd8e3;font-size:13px}.util .wrap{display:flex;justify-content:flex-end;gap:24px;padding:8px 32px}
+header{border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+.logo{font-family:'Libre Baskerville',serif;font-size:22px;color:var(--navy);line-height:1.1}.logo small{display:block;font-family:'Source Sans 3';font-size:11px;letter-spacing:.18em;color:var(--red);font-weight:700}
+nav{display:flex;align-items:center;gap:34px;font-weight:600;font-size:15px;letter-spacing:.04em;text-transform:uppercase}
+.donate{background:var(--red);color:#fff;padding:12px 26px;font-weight:700;letter-spacing:.08em}
+.burger{display:none}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;padding:64px 0 56px}
+.kicker{color:var(--red);font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:16px}
+.hero h1{font-size:46px;line-height:1.15;color:var(--navy);margin-bottom:22px}
+.hero p{font-size:19px;line-height:1.6;color:#333;margin:0 0 28px}
+.btn{display:inline-block;border:2px solid var(--navy);color:var(--navy);padding:12px 24px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:14px;margin-right:12px}
+.btn.solid{background:var(--navy);color:#fff}
+.heroimg{background:url(bg1.jpg) center/cover;min-height:380px}
+.stats{border-top:4px solid var(--navy);background:#f6f7f9}.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.stat{padding:36px 28px;border-right:1px solid var(--line)}.stat:last-child{border:0}
+.stat b{font-family:'Libre Baskerville',serif;font-size:44px;color:var(--red);display:block}.stat span{font-weight:600;font-size:16px;display:block;margin:6px 0}.stat em{font-size:12px;color:var(--mute);font-style:normal}
+section{padding:72px 0}.sh{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:32px}
+.sh h2{font-size:30px;color:var(--navy)}.sh a{color:var(--blue);font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.06em}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.card .im{height:190px;background-size:cover;background-position:center;margin-bottom:18px}
+.tag{color:var(--red);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.card h3{font-size:21px;line-height:1.35;margin:8px 0 10px;color:var(--navy)}.card p{color:#444;line-height:1.55;margin:0}
+.issues{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line)}
+.issue{padding:28px;border-right:1px solid var(--line)}.issue:last-child{border:0}.issue h3{font-size:19px;color:var(--navy);margin-bottom:8px}.issue p{margin:0;color:#444;line-height:1.5;font-size:15px}
+.upd{display:grid;grid-template-columns:1fr 1fr;gap:48px}.upd li{list-style:none;border-bottom:1px solid var(--line);padding:16px 0}.upd ul{margin:0;padding:0}
+.upd li b{display:block;font-size:13px;color:var(--mute);letter-spacing:.08em;text-transform:uppercase}.upd li span{font-family:'Libre Baskerville';font-size:18px;color:var(--navy)}
+.mission{background:var(--navy);color:#fff;text-align:center}.mission blockquote{font-family:'Libre Baskerville';font-size:26px;line-height:1.5;max-width:900px;margin:0 auto 28px}
+.dband{border-top:4px solid var(--red)}.dband .wrap{display:flex;justify-content:space-between;align-items:center;gap:32px}
+.dband h2{font-size:30px;color:var(--navy)}.dband p{color:#444;font-size:17px}
+footer{background:#071d34;color:#b9c4d1;padding:48px 0;font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+footer i{font-family:'Libre Baskerville';color:#fff;font-size:17px;max-width:520px}
+@media(max-width:700px){.wrap{padding:0 20px}.util{display:none}nav a:not(.donate){display:none}.burger{display:block;font-size:26px;color:var(--navy)}nav{gap:16px}
+.donate{padding:10px 16px;font-size:13px}.logo{font-size:17px}header .wrap{height:68px}
+.hero{grid-template-columns:1fr;gap:28px;padding:36px 0}.hero h1{font-size:32px}.hero p{font-size:17px}.heroimg{min-height:220px;order:-1}
+.btn{display:block;text-align:center;margin:0 0 12px}.stats .wrap,.cards,.issues,.upd{grid-template-columns:1fr}.stat,.issue{border-right:0;border-bottom:1px solid var(--line)}
+section{padding:48px 0}.sh h2{font-size:24px}.mission blockquote{font-size:20px}.dband .wrap{flex-direction:column;align-items:flex-start}}
+</style></head><body>
+<div class="util"><div class="wrap"><a>info@natbr.org</a><a>Join NATBR</a></div></div>
+<header><div class="wrap"><a class="logo">National Alliance for<br>Traditional Birth Rights<small>NATBR</small></a>
+<nav><a>Issues</a><a>Research</a><a>About</a><a class="donate">Donate</a><span class="burger">☰</span></nav></div></header>
+<div class="wrap hero"><div><div class="kicker">The Issue</div>
+<h1>The United States is facing a preventable maternal health crisis.</h1>
+<p>Hospital consolidation, insurance dominance, regulatory expansion and maternity deserts turned maternity care into a monopoly. Families are left with coercion, liability pressure and less choice.</p>
+<a class="btn solid">Read the case for change</a><a class="btn">Watch the film</a></div><div class="heroimg"></div></div>
+<div class="stats"><div class="wrap">
+<div class="stat"><b>1 in 3</b><span>U.S. babies is born by cesarean.</span><em>32.4% of births in 2024 · CDC / NCHS, Births: Final Data for 2024</em></div>
+<div class="stat"><b>1 in 5</b><span>U.S. mothers reported mistreatment during maternity care.</span><em>CDC Vital Signs, MMWR 2023</em></div>
+<div class="stat"><b>38</b><span>Pennsylvania labor and delivery units have closed since 2005.</span><em>PA DHS Rural Health Transformation Plan (via WHP-TV, 2026)</em></div></div></div>
+<section><div class="wrap"><div class="sh"><h2>Featured Research &amp; Initiatives</h2><a>All research →</a></div><div class="cards">
+<a class="card"><div class="im" style="background-image:url(bg2.jpg)"></div><div class="tag">Federal Policy · January 2026</div><h3>NATBR received by HHS leadership</h3><p>NATBR presented a position statement, national data and a proposed framework to leadership of the U.S. Department of Health and Human Services.</p></a>
+<a class="card"><div class="im" style="background-image:url(bg3.jpg)"></div><div class="tag">Litigation · Update</div><h3>Lawsuit update: awaiting a ruling</h3><p>The injunction hearing was held August 5, 2026. No ruling has been issued yet. Updates are posted here as the case moves.</p></a>
+<a class="card"><div class="im" style="background-image:url(bg1.jpg)"></div><div class="tag">Initiative</div><h3>A bright future: what change looks like</h3><p>Protections for midwives and the families who choose them, Safe Passages transfers, and hospitals that publish what they have on site.</p></a></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="sh"><h2>Issues</h2><a>All issues →</a></div><div class="issues">
+<div class="issue"><h3>Informed Consent</h3><p>Restore informed refusal in every clinical guideline.</p></div>
+<div class="issue"><h3>Choice</h3><p>Protect traditional midwifery and the families who choose it.</p></div>
+<div class="issue"><h3>Access</h3><p>When the nearest labor and delivery unit is 45 minutes away, every minute counts.</p></div>
+<div class="issue"><h3>Safe Transfers</h3><p>Safe, respectful transfers from home to hospital.</p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap upd"><div><div class="sh"><h2>Latest Updates</h2><a>All →</a></div><ul>
+<li><b>Litigation</b><span>Injunction hearing held Aug 5, 2026. No ruling yet.</span></li>
+<li><b>Federal Policy</b><span>HHS visit, January 2026</span></li>
+<li><b>Film</b><span>Access: when every minute counts (2:06)</span></li></ul></div>
+<div><div class="sh"><h2>Not the nurses. Not the doctors.</h2></div><p style="font-size:18px;line-height:1.6;color:#333">The doctors and nurses in our hospitals are tired and stretched thin, and most of them care deeply. They are bound by policy, insurance rules, liability fears and time limits. The people at the bedside are not the enemy. The system above them is.</p><a class="btn">It's time for change</a></div></div></section>
+<section class="mission"><div class="wrap"><blockquote>“Families possess a fundamental right to make informed decisions regarding pregnancy, birth, and newborn care, including the right to choose traditional midwifery and community-based birth options.”</blockquote><a class="btn" style="border-color:#fff;color:#fff">Our mission</a></div></section>
+<section class="dband"><div class="wrap"><div><h2>Change starts here.</h2><p>Your gift goes directly to grassroots efforts.</p></div><a class="donate" style="font-size:16px;padding:16px 36px">Donate</a></div></section>
+<footer><div class="wrap"><i>“Every system claims to protect safety. The test is whether it also protects liberty.”</i><div>Join NATBR Today<br>info@natbr.org</div></div></footer>
+</body></html>

@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.bak*
+*.tmp
+.env
+.env.*
+*credentials*.json
+client_secret*.json
+# Client files never go here
+*intake*filled*
+*chart*export*
